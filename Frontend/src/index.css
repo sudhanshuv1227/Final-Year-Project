@@ -1,0 +1,145 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply transition-colors duration-200;
+  }
+  
+  body {
+    @apply bg-purple-100 text-gray-900 antialiased;
+    @apply dark:bg-gray-900 dark:text-gray-100;
+    min-height: 100vh;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply px-4 md:px-5 py-2.5 md:py-2.5 rounded-lg text-sm md:text-sm font-medium transition-all duration-300 cursor-pointer;
+    @apply transform hover:scale-105 active:scale-95;
+    @apply shadow-sm hover:shadow-md;
+    min-height: 44px;
+  }
+  
+  .btn-primary {
+    @apply bg-primary text-white hover:bg-primary-dark;
+    @apply hover:shadow-primary/50;
+  }
+  
+  .btn-secondary {
+    @apply bg-secondary text-white hover:bg-secondary-dark;
+    @apply hover:shadow-secondary/50;
+  }
+  
+  .btn-danger {
+    @apply bg-danger text-white hover:bg-danger-dark;
+    @apply hover:shadow-danger/50;
+  }
+  
+  .card {
+    @apply bg-white rounded-lg shadow-md p-5 border border-gray-200;
+    @apply dark:bg-gray-800 dark:shadow-xl dark:border-gray-700;
+    @apply transition-all duration-300 ease-in-out;
+    @apply hover:shadow-xl hover:-translate-y-1;
+    @apply dark:hover:shadow-2xl;
+  }
+  
+  .form-input {
+    @apply w-full px-3 py-2.5 border border-gray-300 rounded-lg text-sm transition-all duration-200 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 bg-white;
+    @apply dark:bg-gray-700 dark:border-gray-600 dark:text-gray-100 dark:focus:border-primary dark:focus:ring-primary/30 dark:placeholder-gray-400;
+    @apply hover:border-gray-400 dark:hover:border-gray-500;
+  }
+  
+  .form-label {
+    @apply block mb-1.5 text-sm font-medium text-gray-700;
+    @apply dark:text-gray-300;
+  }
+  
+  /* Loading spinner */
+  .spinner {
+    @apply inline-block w-5 h-5 border-2 border-current border-t-transparent rounded-full;
+    animation: spin 0.6s linear infinite;
+  }
+  
+  .spinner-lg {
+    @apply w-12 h-12 border-4;
+  }
+  
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  
+  /* Fade in animation */
+  .fade-in {
+    animation: fadeIn 0.5s ease-in;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* Slide in animation */
+  .slide-in {
+    animation: slideIn 0.4s ease-out;
+  }
+  
+  @keyframes slideIn {
+    from {
+      transform: translateX(-100%);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+  
+  /* Pulse animation for loading states */
+  .pulse-slow {
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+  
+  @keyframes pulse {
+    0%, 100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.5;
+    }
+  }
+  
+  /* Skeleton loader */
+  .skeleton {
+    @apply bg-gray-200 dark:bg-gray-700 rounded animate-pulse;
+  }
+  
+  /* Smooth transitions for route changes */
+  .page-transition {
+    animation: pageTransition 0.3s ease-in-out;
+  }
+  
+  @keyframes pageTransition {
+    from {
+      opacity: 0;
+      transform: scale(0.98);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+}

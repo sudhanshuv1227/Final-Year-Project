@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1d4ed8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Wallet Shape -->
+  <rect x="64" y="128" width="384" height="288" rx="24" fill="url(#grad)" stroke="#1e40af" stroke-width="8"/>
+  <!-- Wallet Flap -->
+  <path d="M 64 160 L 64 128 Q 64 96 96 96 L 416 96 Q 448 96 448 128 L 448 160" fill="#2563eb" stroke="#1e40af" stroke-width="8"/>
+  <!-- Card Slot -->
+  <rect x="96" y="192" width="320" height="80" rx="8" fill="#60a5fa" opacity="0.5"/>
+  <!-- Money Symbol -->
+  <text x="256" y="330" font-family="Arial, sans-serif" font-size="120" font-weight="bold" fill="#ffffff" text-anchor="middle">$</text>
+</svg>
